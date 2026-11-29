@@ -5,7 +5,7 @@ project:
   discord:      "nohamouazine"      # Your discord username, for communication and automatically assigning you a Tapeout role (optional)
   description:  "A neuron that accumulates, leaks and sends a spike at the threshold"      # One line description of what your project does
   language:     "Verilog" # other examples include SystemVerilog, Amaranth, VHDL, etc
-  clock_hz:     0       # Clock frequency in Hz (or 0 if not applicable)
+  clock_hz:     10000000       # Clock frequency in Hz (or 0 if not applicable)
 
   # How many tiles your design occupies? A single tile is about 340x160 uM.
   tiles: "1x1"          # Valid values: 1x1, 1x2, 2x2, 3x2, 4x2, 3x4 or 4x4
@@ -18,33 +18,35 @@ project:
   # Don't forget to also update `PROJECT_SOURCES` in test/Makefile.
   source_files:
     - "puce.v"
+    - "duel.v"
     - "neurone.v"
+    - "son.v"
 
 # The pinout of your project. Leave unused pins blank. DO NOT delete or add any pins.
 # This section is for the datasheet/website. Use descriptive names (e.g., RX, TX, MOSI, SCL, SEG_A, etc.).
 pinout:
   # Inputs
-  ui[0]: "entree"
-  ui[1]: "poids[0]"
-  ui[2]: "poids[1]"
-  ui[3]: "poids[2]"
-  ui[4]: "poids[3]"
-  ui[5]: "poids[4]"
-  ui[6]: "poids[5]"
-  ui[7]: ""
+  ui[0]: "lumiere_gauche"
+  ui[1]: "lumiere_droite"
+  ui[2]: "force_gauche[0]"
+  ui[3]: "force_gauche[1]"
+  ui[4]: "force_gauche[2]"
+  ui[5]: "force_droite[0]"
+  ui[6]: "force_droite[1]"
+  ui[7]: "force_droite[2]"
 
   # Outputs
-  uo[0]: "potentiel[0]"
-  uo[1]: "potentiel[1]"
-  uo[2]: "potentiel[2]"
-  uo[3]: "potentiel[3]"
-  uo[4]: "potentiel[4]"
-  uo[5]: "potentiel[5]"
-  uo[6]: "potentiel[6]"
-  uo[7]: "potentiel[7]"
+  uo[0]: "buzzer"
+  uo[1]: "spike_gauche"
+  uo[2]: "spike_droite"
+  uo[3]: "gagnant"
+  uo[4]: ""
+  uo[5]: ""
+  uo[6]: ""
+  uo[7]: ""
 
   # Bidirectional pins
-  uio[0]: "spike"
+  uio[0]: ""
   uio[1]: ""
   uio[2]: ""
   uio[3]: ""

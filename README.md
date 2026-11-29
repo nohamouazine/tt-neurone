@@ -1,8 +1,12 @@
 ![](../../workflows/gds/badge.svg) ![](../../workflows/docs/badge.svg) ![](../../workflows/test/badge.svg) ![](../../workflows/fpga/badge.svg)
 
-# Tiny Tapeout Verilog Project Template
+# Klein Reflex
 
-- [Read the documentation for project](docs/info.md)
+My neurons are the reflex of my robot, Klein. There are two neurons and a buzzer.
+
+- [How it works and how to test it](docs/info.md)
+- [Write-up](https://neuron-website-lime.vercel.app/)
+- [3D view of the chip](https://noham.is-a.dev/tt-neurone/)
 
 ## What is Tiny Tapeout?
 
